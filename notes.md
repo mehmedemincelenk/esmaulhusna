@@ -1,0 +1,3 @@
+- Devamlılık Matematiği = Kupa
+- o halde sözlükte ibn mace ve ibn hacer de olmalı
+- son bölüm: Tırmizi sıralama ezberi
